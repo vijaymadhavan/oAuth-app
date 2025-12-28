@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Rounded rectangle with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D1D5DB"></stop>
+      <stop offset="50%" stop-color="#9CA3AF"></stop>
+      <stop offset="100%" stop-color="#4B5563"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="64" y="64" width="384" height="384" rx="64" ry="64" fill="url(#bgGradient)"></rect>
+
+  <!-- Cube icon -->
+  <path d="M256 128L160 176l96 48 96-48-96-48zM160 304l96 48 96-48M160 240l96 48 96-48" fill="black" fill-opacity="0.8"></path>
+</svg>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32px" height="32px" viewBox="0 0 32 32" version="1.1">
+<defs>
+<linearGradient id="linear0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="1" gradientTransform="matrix(24,0,0,24,4,4)">
+<stop offset="0" style="stop-color:rgb(81.960784%,83.529412%,85.882353%);stop-opacity:1;"/>
+<stop offset="0.5" style="stop-color:rgb(61.176471%,63.921569%,68.627451%);stop-opacity:1;"/>
+<stop offset="1" style="stop-color:rgb(29.411765%,33.333333%,38.823529%);stop-opacity:1;"/>
+</linearGradient>
+</defs>
+<g id="surface1">
+<path style=" stroke:none;fill-rule:nonzero;fill:url(#linear0);" d="M 8 4 L 24 4 C 26.210938 4 28 5.789062 28 8 L 28 24 C 28 26.210938 26.210938 28 24 28 L 8 28 C 5.789062 28 4 26.210938 4 24 L 4 8 C 4 5.789062 5.789062 4 8 4 Z M 8 4 "/>
+<path style=" stroke:none;fill-rule:nonzero;fill:rgb(0%,0%,0%);fill-opacity:0.8;" d="M 16 8 L 10 11 L 16 14 L 22 11 Z M 10 19 L 16 22 L 22 19 M 10 15 L 16 18 L 22 15 "/>
+</g>
+</svg>
